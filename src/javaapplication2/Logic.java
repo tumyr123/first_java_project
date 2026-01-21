@@ -9,5 +9,5 @@ package javaapplication2;
  * @author admin
  */
 public class Logic {
-    
+    //this had made nofing yet(future update)
 }
