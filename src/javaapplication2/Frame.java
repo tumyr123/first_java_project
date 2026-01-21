@@ -3,6 +3,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
  */
 package javaapplication2;
+import java.awt.event.ActionListener;
 
 /**
  *
@@ -17,6 +18,32 @@ public class Frame extends javax.swing.JFrame {
      */
     public Frame() {
         initComponents();
+    }
+    
+    public void set_Button1(ActionListener listener){
+        Button1.addActionListener(listener);
+    }
+    public void set_Button2(ActionListener listener){
+        Button2.addActionListener(listener);
+    }
+    public void set_Button3(ActionListener listener){
+        Button3.addActionListener(listener);
+    }
+    public void set_Button4(ActionListener listener){
+        Button4.addActionListener(listener);
+    }
+    public void set_Button5(ActionListener listener){
+        Button5.addActionListener(listener);
+    }
+    public void set_Button6(ActionListener listener){
+        Button6.addActionListener(listener);
+    }
+    
+    
+    
+    public void set_Label_text(String text){
+    
+        Label.setText(text);
     }
 
     /**
