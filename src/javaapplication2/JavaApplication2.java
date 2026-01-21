@@ -15,6 +15,20 @@ public class JavaApplication2 {
      */
     public static void main(String[] args) {
         // TODO code application logic here
+        Test MyTest = new Test();
+        MyTest.test_frame();
     }
     
+}
+
+
+class Test{
+    public void test_frame(){
+    
+    
+        Logic MyLogic = new Logic();
+        Frame MyFrame = new Frame();
+        MyFrame.setVisible(true);
+    }
+
 }
